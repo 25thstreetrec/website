@@ -6,7 +6,7 @@ import '@fontsource/poppins/700.css';
 import '../styles/global.css';
 const { title, description, active = '', noindex = false, schema = null } = Astro.props;
 const site = 'https://www.25thstreetrecording.com';
-const canonical = new URL(Astro.url.pathname, site).href.replace(/\/$/, '') || site;
+const canonical = new URL(Astro.url.pathname.replace(/\.html$/, '').replace(/\/index$/, '/'), site).href.replace(/(.)\/$/, '$1');
 const GA = import.meta.env.PUBLIC_GA_ID;
 const business = {
   '@context': 'https://schema.org',
@@ -65,7 +65,7 @@ const business = {
 <a href="/mastering" aria-current={active==="/mastering"?"page":undefined} style="padding: 14px 0">Mastering</a>
 <a href="/contact" aria-current={active==="/contact"?"page":undefined} style="padding: 14px 0">Contact</a>
 </nav>
-<a href="/about" class="hdr-cta" style="font-size: 14px; letter-spacing: 0.14em; text-transform: uppercase; border: 2px solid #f2efe9; padding: 12px 22px">Contact Us</a>
+<a href="/contact" class="hdr-cta" style="font-size: 14px; letter-spacing: 0.14em; text-transform: uppercase; border: 2px solid #f2efe9; padding: 12px 22px">Contact Us</a>
 </header>
 <main id="main">
 <slot />

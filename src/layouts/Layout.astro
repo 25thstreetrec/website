@@ -82,13 +82,11 @@ const business = {
 <a href="/privacy-policy" style="padding: 12px 0">Privacy</a>
 <a href="/terms" style="padding: 12px 0">Terms</a>
 </div>
-<form name="newsletter" method="POST" action="/thanks" data-netlify="true" netlify-honeypot="company" style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 12px">
-<input type="hidden" name="form-name" value="newsletter">
-<p hidden><label>Leave this empty <input name="company"></label></p>
+<form id="newsletter" method="POST" action="https://app.kit.com/forms/10333193/subscriptions" style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 12px">
 <h2 style="margin: 0; font-weight: 700; font-size: 22px; letter-spacing: -0.01em">Keep in touch</h2>
 <label for="news" style="color: #a3a6a6">Sign up with your email address to receive news and updates.</label>
 <div style="display: flex; flex-wrap: wrap; gap: 12px">
-<input id="news" name="email" type="email" required autocomplete="email" placeholder="Email Address" style="flex: 1 1 200px; min-height: 50px; box-sizing: border-box; background: transparent; border: 0; border-bottom: 1px solid #a3a6a6; color: #f2efe9; font: inherit; padding: 8px 0">
+<input id="news" name="email_address" type="email" required autocomplete="email" placeholder="Email Address" style="flex: 1 1 200px; min-height: 50px; box-sizing: border-box; background: transparent; border: 0; border-bottom: 1px solid #a3a6a6; color: #f2efe9; font: inherit; padding: 8px 0">
 <button type="submit" style="min-height: 50px; padding: 0 26px; background: #f2efe9; color: #17191a; border: 0; font: inherit; font-size: 14px; letter-spacing: 0.16em; text-transform: uppercase; cursor: pointer">Sign Up</button>
 </div>
 <div style="font-size: 14px; color: #a3a6a6; padding-top: 20px">©25th Street Recording LLC</div>
@@ -99,7 +97,10 @@ const business = {
 document.addEventListener('click',function(e){var a=e.target.closest('a');if(!a)return;var h=a.getAttribute('href')||'';if(window.gtag){if(h.indexOf('tel:')===0)gtag('event','phone_click');if(h.indexOf('mailto:')===0)gtag('event','email_click');}
 if(a.id==='film'){e.preventDefault();var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/N_RvYlCOUqc?autoplay=1&rel=0';f.title='25th Street Recording: Make Your Masterpiece';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.style.cssText='display:block;width:100%;aspect-ratio:16/9;border:0;background:#000';a.replaceWith(f);if(window.gtag)gtag('event','video_play');}});
 var mb=document.querySelector('.menu-btn'),nv=document.getElementById('site-nav');if(mb&&nv){mb.addEventListener('click',function(){var o=nv.classList.toggle('open');mb.setAttribute('aria-expanded',o?'true':'false');mb.firstElementChild.textContent=o?'Close':'Menu';});}
-document.addEventListener('submit',function(e){if(window.gtag)gtag('event','generate_lead',{form_name:e.target.getAttribute('name')||''});});
+document.addEventListener('submit',function(e){if(window.gtag)gtag('event','generate_lead',{form_name:e.target.getAttribute('name')||e.target.id||''});});
+(function(){var f=document.getElementById('newsletter');if(!f||!window.fetch)return;f.addEventListener('submit',function(e){e.preventDefault();var btn=f.querySelector('button[type=submit]');if(btn){btn.disabled=true;btn.textContent='Signing up';}
+var msg=f.querySelector('.nl-msg');if(!msg){msg=document.createElement('p');msg.className='nl-msg';msg.setAttribute('role','status');msg.style.cssText='margin:0;color:#d6d8d8';btn.parentNode.insertAdjacentElement('afterend',msg);}
+fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}}).then(function(r){if(!r.ok)throw 0;return r.json().catch(function(){return {}})}).then(function(j){if(j&&j.status&&j.status!=='success')throw 0;f.reset();msg.textContent='Thank you. Please check your inbox to confirm your subscription.';if(btn){btn.textContent='Sign Up';btn.disabled=false;}}).catch(function(){msg.textContent='Sorry, that did not go through. Please try again.';if(btn){btn.textContent='Sign Up';btn.disabled=false;}});});})();
 (function(){var m=document.getElementById('main');if(!m)return;var f=m.querySelector('section');if(f){var hi=f.querySelector(':scope > img');if(hi)hi.classList.add('hero-img');}
 if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
 var sel='h1,h2,h3,p,blockquote,figure,ul,form,img,a[href]>img,section>a,section>div>a';var c=[].slice.call(m.querySelectorAll(sel)).filter(function(el){return !el.classList.contains('hero-img')&&!el.closest('#film ~ *, iframe')});

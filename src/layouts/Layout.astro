@@ -1,0 +1,102 @@
+---
+import '@fontsource/poppins/400.css';
+import '@fontsource/poppins/500.css';
+import '@fontsource/poppins/700.css';
+import '../styles/global.css';
+const { title, description, active = '', noindex = false, schema = null } = Astro.props;
+const site = 'https://www.25thstreetrecording.com';
+const canonical = new URL(Astro.url.pathname, site).href.replace(/\/$/, '') || site;
+const GA = import.meta.env.PUBLIC_GA_ID;
+const business = {
+  '@context': 'https://schema.org',
+  '@type': ['LocalBusiness', 'ProfessionalService'],
+  '@id': site + '/#studio',
+  name: '25th Street Recording',
+  description: 'Recording studio in Oakland, California, offering recording, mixing and mastering.',
+  url: site,
+  telephone: '+1-510-788-4089',
+  email: 'info@25thstreetrecording.com',
+  foundingDate: '2012',
+  image: site + '/images/share.jpg',
+  logo: site + '/favicon.png',
+  address: { '@type': 'PostalAddress', streetAddress: '426 25th Street', addressLocality: 'Oakland', addressRegion: 'CA', postalCode: '94612', addressCountry: 'US' },
+  areaServed: 'San Francisco Bay Area',
+  sameAs: ['https://www.instagram.com/25thstreetrecording', 'https://www.facebook.com/25thStreetRec', 'https://www.youtube.com/watch?v=N_RvYlCOUqc'],
+};
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title}</title>
+<meta name="description" content={description}>
+<link rel="canonical" href={canonical}>
+{noindex && <meta name="robots" content="noindex">}
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/favicon.png">
+<link rel="manifest" href="/site.webmanifest">
+<script is:inline>document.documentElement.classList.add("js")</script>
+<meta name="theme-color" content="#17191a">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="25th Street Recording">
+<meta property="og:title" content={title}>
+<meta property="og:description" content={description}>
+<meta property="og:url" content={canonical}>
+<meta property="og:image" content={site + '/images/share.jpg'}>
+<meta name="twitter:card" content="summary_large_image">
+<link rel="sitemap" href="/sitemap-index.xml">
+<script type="application/ld+json" set:html={JSON.stringify(business)}></script>
+{schema && <script type="application/ld+json" set:html={JSON.stringify(schema)}></script>}
+{GA && <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${GA}`}></script>}
+{GA && <script is:inline define:vars={{ GA }}>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;gtag('js',new Date());gtag('config',GA);</script>}
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+<header style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 32px; padding: 20px 5%">
+<a href="/" aria-label="25th Street Recording, home" style="display: flex; align-items: flex-end; gap: 12px; padding: 6px 0"><span style="font-family: 'Poppins', sans-serif; font-weight: 700; font-size: 15px; line-height: 1.15">25th<br>Street<br>Recording</span><img src="/images/mark-white.png" alt="" width="28" height="76" style="display: block; height: 76px; width: auto"></a>
+<button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><span>Menu</span><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M3 7h18M3 12h18M3 17h18"></path></svg></button>
+<nav id="site-nav" class="site-nav" aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 4px 32px; font-size: 14px; letter-spacing: 0.14em; text-transform: uppercase">
+<a href="/studios" aria-current={active==="/studios"?"page":undefined} style="padding: 14px 0">Rooms</a>
+<a href="/about" aria-current={active==="/about"?"page":undefined} style="padding: 14px 0">About</a>
+<a href="/guide" aria-current={active==="/guide"?"page":undefined} style="padding: 14px 0">Guidebook</a>
+<a href="/services" aria-current={active==="/services"?"page":undefined} style="padding: 14px 0">Services</a>
+<a href="/mastering" aria-current={active==="/mastering"?"page":undefined} style="padding: 14px 0">Mastering</a>
+<a href="/contact" aria-current={active==="/contact"?"page":undefined} style="padding: 14px 0">Contact</a>
+</nav>
+</header>
+<main id="main">
+<slot />
+</main>
+<footer style="border-top: 1px solid #3a3e40; padding: 72px 5% 48px; display: flex; flex-wrap: wrap; gap: 48px 64px; justify-content: space-between">
+<div style="flex: 1 1 260px; display: flex; flex-direction: column; gap: 10px">
+<img src="/images/logo-white.png" alt="25th Street Recording" style="display: block; height: 140px; width: auto; align-self: flex-start; margin-bottom: 12px">
+<a href="https://www.google.com/maps/search/?api=1&query=25th%20Street%20Recording%2C%20426%2025th%20Street%2C%20Oakland%2C%20CA%2094612" rel="noopener" style="color: #a3a6a6">426 25th Street<br>Oakland, CA 94612</a>
+<a href="tel:+15107884089" style="padding: 10px 0">510-788-4089</a>
+</div>
+<div style="flex: 1 1 200px; display: flex; flex-direction: column; font-size: 14px; letter-spacing: 0.14em; text-transform: uppercase">
+<a href="https://www.instagram.com/25thstreetrecording" rel="noopener" style="padding: 12px 0">Instagram</a>
+<a href="https://www.facebook.com/25thStreetRec" rel="noopener" style="padding: 12px 0">Facebook</a>
+<a href="/privacy-policy" style="padding: 12px 0">Privacy</a>
+<a href="/terms" style="padding: 12px 0">Terms</a>
+</div>
+<form name="newsletter" method="POST" action="/thanks" data-netlify="true" netlify-honeypot="company" style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 12px">
+<input type="hidden" name="form-name" value="newsletter">
+<p hidden><label>Leave this empty <input name="company"></label></p>
+<label for="news" style="font-size: 14px; letter-spacing: 0.14em; text-transform: uppercase; color: #a3a6a6">Studio news by email</label>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<input id="news" name="email" type="email" required autocomplete="email" placeholder="Email address" style="flex: 1 1 200px; min-height: 50px; box-sizing: border-box; background: transparent; border: 0; border-bottom: 1px solid #a3a6a6; color: #f2efe9; font: inherit; padding: 8px 0">
+<button type="submit" style="min-height: 50px; padding: 0 26px; background: #f2efe9; color: #17191a; border: 0; font: inherit; font-size: 14px; letter-spacing: 0.16em; text-transform: uppercase; cursor: pointer">Sign up</button>
+</div>
+<div style="font-size: 14px; color: #a3a6a6; padding-top: 20px">© 25th Street Recording LLC</div>
+</form>
+</footer>
+<div class="callbar"><a href="tel:+15107884089">Call the studio</a><a href="/contact" class="primary">Book a session</a></div>
+<script is:inline>
+document.addEventListener('click',function(e){var a=e.target.closest('a');if(!a)return;var h=a.getAttribute('href')||'';if(window.gtag){if(h.indexOf('tel:')===0)gtag('event','phone_click');if(h.indexOf('mailto:')===0)gtag('event','email_click');}
+if(a.id==='film'){e.preventDefault();var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/N_RvYlCOUqc?autoplay=1&rel=0';f.title='25th Street Recording: Make Your Masterpiece';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.style.cssText='display:block;width:100%;aspect-ratio:16/9;border:0;background:#000';a.replaceWith(f);if(window.gtag)gtag('event','video_play');}});
+var mb=document.querySelector('.menu-btn'),nv=document.getElementById('site-nav');if(mb&&nv){mb.addEventListener('click',function(){var o=nv.classList.toggle('open');mb.setAttribute('aria-expanded',o?'true':'false');mb.firstElementChild.textContent=o?'Close':'Menu';});}
+document.addEventListener('submit',function(e){if(window.gtag)gtag('event','generate_lead',{form_name:e.target.getAttribute('name')||''});});
+</script>
+</body>
+</html>

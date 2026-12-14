@@ -100,6 +100,13 @@ document.addEventListener('click',function(e){var a=e.target.closest('a');if(!a)
 if(a.id==='film'){e.preventDefault();var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/N_RvYlCOUqc?autoplay=1&rel=0';f.title='25th Street Recording: Make Your Masterpiece';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.style.cssText='display:block;width:100%;aspect-ratio:16/9;border:0;background:#000';a.replaceWith(f);if(window.gtag)gtag('event','video_play');}});
 var mb=document.querySelector('.menu-btn'),nv=document.getElementById('site-nav');if(mb&&nv){mb.addEventListener('click',function(){var o=nv.classList.toggle('open');mb.setAttribute('aria-expanded',o?'true':'false');mb.firstElementChild.textContent=o?'Close':'Menu';});}
 document.addEventListener('submit',function(e){if(window.gtag)gtag('event','generate_lead',{form_name:e.target.getAttribute('name')||''});});
+(function(){var m=document.getElementById('main');if(!m)return;var f=m.querySelector('section');if(f){var hi=f.querySelector(':scope > img');if(hi)hi.classList.add('hero-img');}
+if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+var sel='h1,h2,h3,p,blockquote,figure,ul,form,img,a[href]>img,section>a,section>div>a';var c=[].slice.call(m.querySelectorAll(sel)).filter(function(el){return !el.classList.contains('hero-img')&&!el.closest('#film ~ *, iframe')});
+c=c.filter(function(el){var p=el.parentElement;while(p&&p!==m){if(c.indexOf(p)>-1)return false;p=p.parentElement}return true});
+c.forEach(function(el){el.classList.add('rv')});
+var io=new IntersectionObserver(function(es){var n=0;es.forEach(function(e){if(e.isIntersecting){e.target.style.setProperty('--d',Math.min(n*90,450)+'ms');n++;e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:0.08});
+c.forEach(function(el){io.observe(el)});})();
 </script>
 </body>
 </html>

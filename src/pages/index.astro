@@ -1,102 +1,104 @@
 ---
 import Layout from '../layouts/Layout.astro';
 ---
-<Layout title="25th Street Recording | Recording Studio in Oakland, CA" description="Two studios and a 1,400 square foot live room in Oakland. Recording, mixing and mastering for music, voice and podcasts. Book a session or a tour." active="/">
+<Layout title="25th Street Recording | Recording Studio in Oakland, CA" description="A world-class recording studio in Oakland, CA. Studio A, Studio B, a 1,400 square foot live room and isolation rooms for music, vocals and podcasts." active="/">
 <section style="position: relative; height: clamp(520px, 54.2vw, 780px); overflow: hidden">
-<img src="/images/studio-a-control-room-1500.webp" srcset="/images/studio-a-control-room-800.webp 800w, /images/studio-a-control-room-1500.webp 1500w" sizes="(max-width: 760px) 100vw, 100vw" fetchpriority="high" alt="Studio A control room" style="position: absolute; inset: 0; width: 100%; height: 100%; background: #242729; display: block; min-width: 0; object-fit: cover">
-<div style="position: absolute; left: 0; right: 0; bottom: 0; height: 60%; background: linear-gradient(to top, rgba(23,25,26,0.92), rgba(23,25,26,0)); pointer-events: none"></div>
-<div style="position: absolute; left: 5%; right: 5%; bottom: 56px; display: flex; flex-direction: column; gap: 18px; pointer-events: none">
-<div style="font-size: 14px; letter-spacing: 0.18em; text-transform: uppercase; color: #d6d8d8">Oakland, California · Since 2012</div>
-<h1 style="margin: 0; font-family: 'Poppins', sans-serif; font-weight: 700; letter-spacing: -0.02em; font-size: clamp(38px, 5.2vw, 78px); line-height: 1.04; max-width: 1000px">Make your masterpiece.</h1>
+<img src="/images/studio-a-control-room-1500.webp" srcset="/images/studio-a-control-room-800.webp 800w, /images/studio-a-control-room-1500.webp 1500w" sizes="100vw" fetchpriority="high" alt="Studio A control room" style="display: block; min-width: 0; object-fit: cover; background: #242729; position: absolute; inset: 0; width: 100%; height: 100%">
+<div style="position: absolute; left: 0; right: 0; bottom: 0; height: 65%; background: linear-gradient(to top, rgba(23,25,26,0.92), rgba(23,25,26,0)); pointer-events: none"></div>
+<div style="position: absolute; left: 5%; right: 5%; bottom: clamp(32px, 4vw, 56px); display: flex; flex-direction: column; gap: 14px">
+<h1 style="margin: 0; font-family: 'Poppins', sans-serif; font-weight: 700; letter-spacing: -0.02em; font-size: clamp(44px, 6.4vw, 96px); line-height: 1.02">25th Street Recording</h1>
+<p style="margin: 0; font-weight: 500; font-size: clamp(19px, 2vw, 26px); color: #f2efe9">A World-Class Recording Studio in Oakland, CA</p>
 </div>
 </section>
 
-<section style="display: flex; flex-wrap: wrap; gap: 32px 80px; padding: clamp(72px, 9.7vw, 140px) 5% clamp(64px, 8.4vw, 120px); max-width: 1320px; margin: 0 auto">
-<div style="flex: 1 1 200px; font-size: 14px; letter-spacing: 0.18em; text-transform: uppercase; color: #a3a6a6; padding-top: 8px">The studio</div>
-<div style="flex: 4 1 520px; display: flex; flex-direction: column; gap: 36px">
-<p style="margin: 0; font-family: 'Poppins', sans-serif; font-weight: 700; letter-spacing: -0.02em; font-size: clamp(22px, 2.3vw, 32px); line-height: 1.3">Two studios and a 1,400 square foot live room under open skylights, designed from the ground up for sound. Rare microphones, a wall of guitars and a Steinway grand are always within reach. So is a team that makes long days feel easy. All of it is here in service of the take.</p>
-<a href="/contact" style="align-self: flex-start; font-size: 14px; letter-spacing: 0.16em; text-transform: uppercase; border: 2px solid #f2efe9; padding: 16px 28px">Book a session</a>
-</div>
+<section style="padding: clamp(72px, 9.7vw, 140px) 5% clamp(64px, 8.4vw, 120px); max-width: 1100px; display: flex; flex-direction: column; gap: 36px">
+<p style="margin: 0; font-weight: 500; font-size: clamp(22px, 2.3vw, 30px); line-height: 1.4">At 25th Street Recording, we’re passionate about helping you bring your creative vision to life. Whether it’s music, vocals, or podcasts, we’re here for you every step of the way. With top-notch equipment and a friendly team, we’ll make sure you capture your best performances in one of the most comfortable and inspiring environments anywhere.</p>
+<a href="/contact" style="display: inline-block; align-self: flex-start; font-size: 14px; letter-spacing: 0.16em; text-transform: uppercase; border: 2px solid #f2efe9; padding: 14px 28px">Book Now</a>
 </section>
 
 <section style="display: flex; flex-direction: column; gap: clamp(56px, 6.7vw, 96px); padding: 0 5% clamp(72px, 9.7vw, 140px)">
 <div style="display: flex; flex-wrap: wrap; gap: 48px 40px; align-items: flex-end">
-<figure style="flex: 2 1 480px; margin: 0; display: flex; flex-direction: column; gap: 16px">
-<img src="/images/live-room-1000.webp" srcset="/images/live-room-800.webp 800w, /images/live-room-1000.webp 1000w" sizes="(max-width: 760px) 100vw, 66vw" loading="lazy" decoding="async" alt="Live room, piano and percussion" style="width: 100%; aspect-ratio: 3 / 2; background: #242729; display: block; min-width: 0; object-fit: cover">
-<figcaption style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 24px; font-size: 14px; color: #a3a6a6"><span>Live room · Wood, skylights, 1,400 sq ft</span></figcaption>
-</figure>
-<figure style="flex: 1 1 280px; margin: 0; display: flex; flex-direction: column; gap: 16px">
-<img src="/images/steinway-1500.webp" srcset="/images/steinway-800.webp 800w, /images/steinway-1500.webp 1500w" sizes="(max-width: 760px) 100vw, 66vw" loading="lazy" decoding="async" alt="Steinway keys, close-up" style="width: 100%; aspect-ratio: 4 / 5; background: #242729; display: block; min-width: 0; object-fit: cover">
-<figcaption style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 24px; font-size: 14px; color: #a3a6a6"><span>Steinway · Grand piano</span></figcaption>
-</figure>
+<figure style="flex: 2 1 480px; margin: 0; display: flex; flex-direction: column; gap: 14px"><img src="/images/live-room-1000.webp" srcset="/images/live-room-800.webp 800w, /images/live-room-1000.webp 1000w" sizes="(max-width: 760px) 100vw, 66vw" loading="lazy" decoding="async" alt="Live room with piano and percussion" style="display: block; min-width: 0; object-fit: cover; background: #242729; width: 100%; aspect-ratio: 3 / 2"><figcaption style="font-size: 14px; color: #a3a6a6">Live Room</figcaption></figure>
+<figure style="flex: 1 1 280px; margin: 0; display: flex; flex-direction: column; gap: 14px"><img src="/images/steinway-1500.webp" srcset="/images/steinway-800.webp 800w, /images/steinway-1500.webp 1500w" sizes="(max-width: 760px) 100vw, 66vw" loading="lazy" decoding="async" alt="Steinway grand piano keys" style="display: block; min-width: 0; object-fit: cover; background: #242729; width: 100%; aspect-ratio: 4 / 5"><figcaption style="font-size: 14px; color: #a3a6a6">Steinway grand piano</figcaption></figure>
 </div>
-
 <div style="display: flex; flex-wrap: wrap; gap: 48px 40px; align-items: flex-start">
-<figure style="flex: 1 1 280px; margin: 0; display: flex; flex-direction: column; gap: 16px">
-<img src="/images/iso-1-1500.webp" srcset="/images/iso-1-800.webp 800w, /images/iso-1-1500.webp 1500w" sizes="(max-width: 760px) 100vw, 66vw" loading="lazy" decoding="async" alt="Iso 1, vintage keyboard" style="width: 100%; aspect-ratio: 4 / 5; background: #242729; display: block; min-width: 0; object-fit: cover">
-<figcaption style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 24px; font-size: 14px; color: #a3a6a6"><span>Iso 1 · Floor-to-ceiling windows</span></figcaption>
-</figure>
-<figure style="flex: 2 1 480px; margin: 0; display: flex; flex-direction: column; gap: 16px">
-<img src="/images/studio-b-1000.webp" srcset="/images/studio-b-800.webp 800w, /images/studio-b-1000.webp 1000w" sizes="(max-width: 760px) 100vw, 66vw" loading="lazy" decoding="async" alt="Studio B, brick wall and chandelier" style="width: 100%; aspect-ratio: 3 / 2; background: #242729; display: block; min-width: 0; object-fit: cover">
-<figcaption style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 24px; font-size: 14px; color: #a3a6a6"><span>Studio B · The do-it-all room</span></figcaption>
-</figure>
+<figure style="flex: 1 1 280px; margin: 0; display: flex; flex-direction: column; gap: 14px"><img src="/images/iso-1-1500.webp" srcset="/images/iso-1-800.webp 800w, /images/iso-1-1500.webp 1500w" sizes="(max-width: 760px) 100vw, 66vw" loading="lazy" decoding="async" alt="Iso 1 with vintage keyboard" style="display: block; min-width: 0; object-fit: cover; background: #242729; width: 100%; aspect-ratio: 4 / 5"><figcaption style="font-size: 14px; color: #a3a6a6">Iso 1</figcaption></figure>
+<figure style="flex: 2 1 480px; margin: 0; display: flex; flex-direction: column; gap: 14px"><img src="/images/studio-b-1000.webp" srcset="/images/studio-b-800.webp 800w, /images/studio-b-1000.webp 1000w" sizes="(max-width: 760px) 100vw, 66vw" loading="lazy" decoding="async" alt="Studio B with brick wall and chandelier" style="display: block; min-width: 0; object-fit: cover; background: #242729; width: 100%; aspect-ratio: 3 / 2"><figcaption style="font-size: 14px; color: #a3a6a6">Studio B</figcaption></figure>
 </div>
-
-<figure style="margin: 0; display: flex; flex-direction: column; gap: 16px">
-<img src="/images/guitar-wall-1500.webp" srcset="/images/guitar-wall-800.webp 800w, /images/guitar-wall-1500.webp 1500w" sizes="(max-width: 760px) 100vw, 66vw" loading="lazy" decoding="async" alt="Guitar wall above the amplifiers" style="width: 100%; aspect-ratio: 21 / 9; background: #242729; display: block; min-width: 0; object-fit: cover">
-<figcaption style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 24px; font-size: 14px; color: #a3a6a6"><span>Instruments · A working collection, yours for the session</span></figcaption>
-</figure>
 </section>
 
-<section style="padding: 0 5% clamp(72px, 9.7vw, 140px); max-width: 1320px; margin: 0 auto">
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 12px 32px; padding-bottom: 28px">
-<h2 style="margin: 0; font-family: 'Poppins', sans-serif; font-weight: 700; letter-spacing: -0.02em; font-size: clamp(32px, 3.6vw, 50px); line-height: 1.1">The rooms</h2>
-<a href="/studios" style="font-size: 14px; letter-spacing: 0.16em; text-transform: uppercase; padding: 14px 0">View all rooms</a>
+<section style="display: flex; flex-wrap: wrap; gap: 64px 80px; padding: 0 5% clamp(72px, 9.7vw, 140px)">
+<div style="flex: 1 1 380px"><div style="display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-family: 'Poppins', sans-serif; font-weight: 700; letter-spacing: -0.02em; font-size: clamp(36px, 4vw, 52px); line-height: 1">Studio A</h2>
+<p style="margin: 0; color: #d6d8d8;">Studio A at 25th Street Recording represents the pinnacle of recording studio design. Superior acoustics, vast equipment selections, and incredible listening systems, all wrapped in a beautiful and comfortable space.</p>
+<div style="display: flex; flex-direction: column; gap: 4px; border-top: 1px solid #3a3e40; padding-top: 16px"><div style="font-weight: 500">$1,200 Per 10 Hour Day</div><div style="font-weight: 500">$125 Hourly</div></div>
+<p style="margin: 0; color: #a3a6a6; font-size: 15px;">Equipment list available by request</p>
+</div></div>
+<div style="flex: 1 1 380px"><div style="display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-family: 'Poppins', sans-serif; font-weight: 700; letter-spacing: -0.02em; font-size: clamp(36px, 4vw, 52px); line-height: 1">Studio B</h2>
+<p style="margin: 0; color: #d6d8d8;">Studio B is one of the most capable, and comfortable spaces to record anywhere. Filled with light by day and vibes by night, this room is perfect for writing sessions, overdubs, editing, vocal recordings, audio books, interviews or podcasts. This is our do-it-all room.</p>
+<div style="display: flex; flex-direction: column; gap: 4px; border-top: 1px solid #3a3e40; padding-top: 16px"><div style="font-weight: 500">$80 Hourly</div></div>
+</div></div>
+</section>
+
+<section style="padding: 0 0 clamp(72px, 9.7vw, 140px)">
+<img src="/images/guitar-wall-1500.webp" srcset="/images/guitar-wall-800.webp 800w, /images/guitar-wall-1500.webp 1500w" sizes="100vw" loading="lazy" decoding="async" alt="Guitar wall above the amplifiers" style="display: block; min-width: 0; object-fit: cover; background: #242729; width: 100%; aspect-ratio: 21 / 9">
+</section>
+
+<section style="padding: 0 5% clamp(72px, 9.7vw, 140px); display: flex; flex-direction: column; gap: 56px">
+<div style="display: flex; flex-wrap: wrap; gap: 24px 80px">
+<h2 style="flex: 1 1 300px; margin: 0; font-family: 'Poppins', sans-serif; font-weight: 700; letter-spacing: -0.02em; font-size: clamp(36px, 4vw, 52px); line-height: 1">Our Recording Spaces</h2>
+<div style="flex: 2 1 480px"><p style="margin: 0; color: #d6d8d8; font-size: 19px;">25th Street offers 3 primary recording spaces, acoustically isolated, and designed for easy visual communication. Our large, wood live room breathes ambient life into recordings and creates a sense of warmth and presence. This 1400 square foot room can be set up in a variety of ways to accommodate large setups including chamber orchestras for film scoring. Skylights in the ceiling flood the room with natural daylight.</p></div>
 </div>
-<a href="/studios" style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 32px; padding: 26px 0; border-top: 1px solid #3a3e40"><span style="flex: 2 1 240px; font-family: 'Poppins', sans-serif; font-weight: 700; letter-spacing: -0.02em; font-size: 26px">Studio A</span><span style="flex: 3 1 280px; color: #a3a6a6">High-end room, superior acoustics</span><span style="flex: 2 1 220px; color: #a3a6a6">$125 hourly · $1,200 per 10-hour day</span></a>
-<a href="/studios" style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 32px; padding: 26px 0; border-top: 1px solid #3a3e40"><span style="flex: 2 1 240px; font-family: 'Poppins', sans-serif; font-weight: 700; letter-spacing: -0.02em; font-size: 26px">Studio B</span><span style="flex: 3 1 280px; color: #a3a6a6">Writing, overdubs, vocals, podcasts</span><span style="flex: 2 1 220px; color: #a3a6a6">$80 hourly</span></a>
-<a href="/studios" style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 32px; padding: 26px 0; border-top: 1px solid #3a3e40"><span style="flex: 2 1 240px; font-family: 'Poppins', sans-serif; font-weight: 700; letter-spacing: -0.02em; font-size: 26px">Live room</span><span style="flex: 3 1 280px; color: #a3a6a6">Wood finish, skylights, room for a chamber orchestra</span><span style="flex: 2 1 220px; color: #a3a6a6">1,400 sq ft</span></a>
-<a href="/studios" style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 32px; padding: 26px 0; border-top: 1px solid #3a3e40"><span style="flex: 2 1 240px; font-family: 'Poppins', sans-serif; font-weight: 700; letter-spacing: -0.02em; font-size: 26px">Iso 1</span><span style="flex: 3 1 280px; color: #a3a6a6">Vocals, amps, acoustic instruments</span><span style="flex: 2 1 220px; color: #a3a6a6">Smallest ambient room</span></a>
-<a href="/studios" style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 32px; padding: 26px 0; border-top: 1px solid #3a3e40; border-bottom: 1px solid #3a3e40"><span style="flex: 2 1 240px; font-family: 'Poppins', sans-serif; font-weight: 700; letter-spacing: -0.02em; font-size: 26px">Iso 2</span><span style="flex: 3 1 280px; color: #a3a6a6">Full drum kit or the Steinway grand</span><span style="flex: 2 1 220px; color: #a3a6a6">Wooden diffusion panels</span></a>
+<div style="display: flex; flex-wrap: wrap; gap: 48px 56px">
+<div style="flex: 1 1 300px"><div style="display: flex; flex-direction: column; gap: 16px">
+<h3 style="margin: 0; font-family: 'Poppins', sans-serif; font-weight: 700; letter-spacing: -0.02em; font-size: 28px; line-height: 1">Iso 1</h3>
+<p style="margin: 0; color: #d6d8d8;">Iso 1 is our smallest ambient space. It's extremely versatile, often used for vocals, instrument amplifiers, and acoustic instruments. Producers and engineers enjoy excellent visual communication provided by the floor to ceiling windows during critical recordings.</p>
+</div></div>
+<div style="flex: 1 1 300px"><div style="display: flex; flex-direction: column; gap: 16px">
+<h3 style="margin: 0; font-family: 'Poppins', sans-serif; font-weight: 700; letter-spacing: -0.02em; font-size: 28px; line-height: 1">Iso 2</h3>
+<p style="margin: 0; color: #d6d8d8;">Iso 2 is a medium-sized recording space capable of holding a full drum kit, or our Steinway grand piano. The walls are covered with reflective wooden diffusion panels, which provides a natural and controlled ambience. Iso 2 is an amazing sounding room that works extremely well for any instrument.</p>
+</div></div>
+<div style="flex: 1 1 300px"><div style="display: flex; flex-direction: column; gap: 16px">
+<h3 style="margin: 0; font-family: 'Poppins', sans-serif; font-weight: 700; letter-spacing: -0.02em; font-size: 28px; line-height: 1">Additional Isolation</h3>
+<p style="margin: 0; color: #d6d8d8;">In addition to Iso 1 and 2, there are up to 6 additional spaces which are accessible via tie lines throughout the facility. Amplifiers, Leslie speakers, or other instruments that need to be acoustically isolated can be located in the Hallway, Vestibule, Musician's Lounge, Lobby, Edit Suite, and Mezzanine.</p>
+</div></div>
+</div>
 </section>
 
 <section style="display: flex; flex-direction: column; align-items: center; gap: 32px; text-align: center; padding: clamp(64px, 8.4vw, 120px) 5%; border-top: 1px solid #3a3e40">
-<h2 style="margin: 0; font-family: 'Poppins', sans-serif; font-weight: 700; letter-spacing: -0.02em; font-size: clamp(34px, 4.2vw, 60px); line-height: 1.05">Before you book</h2>
-<p style="margin: 0; color: #d6d8d8; max-width: 520px">Every session starts with a conversation. Tell us what you are making and we will help you plan the rest. The guidebook covers the details.</p>
-<a href="/guide" style="font-size: 14px; letter-spacing: 0.16em; text-transform: uppercase; border: 2px solid #f2efe9; padding: 14px 28px">Read the guidebook</a>
+<h2 style="margin: 0; font-family: 'Poppins', sans-serif; font-weight: 700; letter-spacing: -0.02em; font-size: clamp(34px, 4.2vw, 60px); line-height: 1.05">Questions?</h2>
+<p style="margin: 0; color: #d6d8d8; max-width: 640px">We are here to help. We understand that recording in a professional studio can be overwhelming at first, so please feel free to ask us anything. We want all of our clients to feel at home and have a successful session with us!</p>
+<a href="/guide" style="display: inline-block; align-self: flex-start; font-size: 14px; letter-spacing: 0.16em; text-transform: uppercase; border: 2px solid #f2efe9; padding: 14px 28px; align-self: center">Read the studio guide</a>
 </section>
 
 <section style="padding: 0 5% clamp(56px, 7.2vw, 104px)">
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 12px 32px; padding-bottom: 28px">
-<h2 style="margin: 0; font-family: 'Poppins', sans-serif; font-weight: 700; letter-spacing: -0.02em; font-size: clamp(32px, 3.6vw, 50px); line-height: 1.1">In their words</h2>
-<a href="https://g.page/r/CaEWTipI0NyuEBM/review" rel="noopener" style="font-size: 14px; letter-spacing: 0.16em; text-transform: uppercase; padding: 14px 0">Leave a review on Google</a>
-</div>
 <div style="display: flex; flex-wrap: wrap; gap: 0 56px">
-<figure style="flex: 1 1 420px; margin: 0; display: flex; flex-direction: column; gap: 16px; padding: 28px 0 36px; border-top: 1px solid #3a3e40"><blockquote style="margin: 0; font-family: 'Poppins', sans-serif; font-weight: 700; letter-spacing: -0.02em; font-size: clamp(24px, 2.4vw, 34px); line-height: 1.2; max-width: 560px">“This is, by far, my favorite place to record in the Bay Area.”</blockquote><figcaption style="color: #a3a6a6"><span style="color: #f2efe9; font-weight: 500">Angeline Saris</span> · Five-star Google review, July 2024</figcaption></figure>
-<figure style="flex: 1 1 420px; margin: 0; display: flex; flex-direction: column; gap: 16px; padding: 28px 0 36px; border-top: 1px solid #3a3e40"><blockquote style="margin: 0; font-family: 'Poppins', sans-serif; font-weight: 700; letter-spacing: -0.02em; font-size: clamp(24px, 2.4vw, 34px); line-height: 1.2; max-width: 560px">“Easily one of the best studios I’ve ever made music in.”</blockquote><figcaption style="color: #a3a6a6"><span style="color: #f2efe9; font-weight: 500">Brad Dollar</span> · Five-star Google review, July 2024</figcaption></figure>
-<figure style="flex: 1 1 420px; margin: 0; display: flex; flex-direction: column; gap: 16px; padding: 28px 0 36px; border-top: 1px solid #3a3e40"><blockquote style="margin: 0; font-family: 'Poppins', sans-serif; font-weight: 700; letter-spacing: -0.02em; font-size: clamp(24px, 2.4vw, 34px); line-height: 1.2; max-width: 560px">“This is the best recording studio in the Bay Area.”</blockquote><figcaption style="color: #a3a6a6"><span style="color: #f2efe9; font-weight: 500">Doug Morton</span> · Five-star Google review, July 2024</figcaption></figure>
-<figure style="flex: 1 1 420px; margin: 0; display: flex; flex-direction: column; gap: 16px; padding: 28px 0 36px; border-top: 1px solid #3a3e40"><blockquote style="margin: 0; font-family: 'Poppins', sans-serif; font-weight: 700; letter-spacing: -0.02em; font-size: clamp(24px, 2.4vw, 34px); line-height: 1.2; max-width: 560px">“Hands down the best room in the Bay Area.”</blockquote><figcaption style="color: #a3a6a6"><span style="color: #f2efe9; font-weight: 500">Joe Rut</span> · Five-star Google review, June 2024</figcaption></figure>
+<figure style="flex: 1 1 420px; margin: 0; display: flex; flex-direction: column; gap: 16px; padding: 28px 0 36px; border-top: 1px solid #3a3e40"><blockquote style="margin: 0; font-family: 'Poppins', sans-serif; font-weight: 700; letter-spacing: -0.02em; font-size: clamp(24px, 2.4vw, 34px); line-height: 1.2; max-width: 560px">“This is, by far, my favorite place to record in the Bay Area.”</blockquote><figcaption style="color: #a3a6a6"><span style="color: #f2efe9; font-weight: 500">Angeline Saris</span> · Google review, July 2024</figcaption></figure>
+<figure style="flex: 1 1 420px; margin: 0; display: flex; flex-direction: column; gap: 16px; padding: 28px 0 36px; border-top: 1px solid #3a3e40"><blockquote style="margin: 0; font-family: 'Poppins', sans-serif; font-weight: 700; letter-spacing: -0.02em; font-size: clamp(24px, 2.4vw, 34px); line-height: 1.2; max-width: 560px">“Easily one of the best studios I’ve ever made music in.”</blockquote><figcaption style="color: #a3a6a6"><span style="color: #f2efe9; font-weight: 500">Brad Dollar</span> · Google review, July 2024</figcaption></figure>
+<figure style="flex: 1 1 420px; margin: 0; display: flex; flex-direction: column; gap: 16px; padding: 28px 0 36px; border-top: 1px solid #3a3e40"><blockquote style="margin: 0; font-family: 'Poppins', sans-serif; font-weight: 700; letter-spacing: -0.02em; font-size: clamp(24px, 2.4vw, 34px); line-height: 1.2; max-width: 560px">“This is the best recording studio in the Bay Area.”</blockquote><figcaption style="color: #a3a6a6"><span style="color: #f2efe9; font-weight: 500">Doug Morton</span> · Google review, July 2024</figcaption></figure>
+<figure style="flex: 1 1 420px; margin: 0; display: flex; flex-direction: column; gap: 16px; padding: 28px 0 36px; border-top: 1px solid #3a3e40"><blockquote style="margin: 0; font-family: 'Poppins', sans-serif; font-weight: 700; letter-spacing: -0.02em; font-size: clamp(24px, 2.4vw, 34px); line-height: 1.2; max-width: 560px">“Hands down the best room in the Bay Area.”</blockquote><figcaption style="color: #a3a6a6"><span style="color: #f2efe9; font-weight: 500">Joe Rut</span> · Google review, June 2024</figcaption></figure>
 </div>
+<a href="https://g.page/r/CaEWTipI0NyuEBM/review" rel="noopener" style="display: inline-block; margin-top: 12px; font-size: 14px; letter-spacing: 0.16em; text-transform: uppercase; padding: 14px 0">Leave a review on Google</a>
 </section>
 
 <section style="padding: 0 5% clamp(72px, 9.7vw, 140px)">
-<a id="film" href="https://www.youtube.com/watch?v=N_RvYlCOUqc" aria-label="Watch the 25th Street Recording film on YouTube" style="position: relative; display: block; aspect-ratio: 16 / 9; overflow: hidden; background: #242729">
-<img src="/images/live-room-wide-1500.webp" srcset="/images/live-room-wide-800.webp 800w, /images/live-room-wide-1500.webp 1500w" sizes="(max-width: 760px) 100vw, 66vw" loading="lazy" decoding="async" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block; object-fit: cover">
+<a id="film" href="https://www.youtube.com/watch?v=N_RvYlCOUqc" aria-label="Watch Make Your Masterpiece on YouTube" style="position: relative; display: block; aspect-ratio: 16 / 9; overflow: hidden; background: #242729">
+<img src="/images/live-room-wide-1500.webp" srcset="/images/live-room-wide-800.webp 800w, /images/live-room-wide-1500.webp 1500w" sizes="90vw" loading="lazy" decoding="async" alt="" style="display: block; min-width: 0; object-fit: cover; background: #242729; position: absolute; inset: 0; width: 100%; height: 100%">
 <span style="position: absolute; inset: 0; background: rgba(23,25,26,0.45)"></span>
 <span style="position: absolute; left: 50%; top: 50%; width: 112px; height: 112px; margin: -56px 0 0 -56px"><svg viewBox="0 0 112 112" width="112" height="112" aria-hidden="true"><circle cx="56" cy="56" r="54" fill="none" stroke="#f2efe9" stroke-width="3"></circle><path d="M46 36 L80 56 L46 76 Z" fill="#f2efe9"></path></svg></span>
-<span style="position: absolute; left: 4%; right: 4%; bottom: 6%; display: flex; flex-direction: column; gap: 8px"><span style="font-size: 14px; letter-spacing: 0.18em; text-transform: uppercase">Watch the film</span><span style="font-weight: 700; letter-spacing: -0.02em; font-size: clamp(28px, 3.4vw, 48px); line-height: 1.05">Inside 25th Street</span></span>
+<span style="position: absolute; left: 4%; right: 4%; bottom: 6%; font-weight: 700; letter-spacing: -0.02em; font-size: clamp(28px, 3.4vw, 48px); line-height: 1.05">Make Your Masterpiece</span>
 </a>
 </section>
 
 <section style="padding: 0 5% clamp(72px, 9.7vw, 140px)">
-<h2 style="margin: 0 0 28px; font-family: 'Poppins', sans-serif; font-weight: 700; letter-spacing: -0.02em; font-size: clamp(32px, 3.6vw, 50px); line-height: 1.1">Gallery</h2>
 <div style="display: flex; flex-wrap: wrap; gap: 24px">
-<img src="/images/live-room-wide-1500.webp" srcset="/images/live-room-wide-800.webp 800w, /images/live-room-wide-1500.webp 1500w" sizes="(max-width: 760px) 100vw, 66vw" loading="lazy" decoding="async" alt="Live room, wide view" style="flex: 1 1 320px; min-width: 0; display: block; aspect-ratio: 3 / 2; background: #242729; object-fit: cover">
-<img src="/images/studio-a-console-1500.webp" srcset="/images/studio-a-console-800.webp 800w, /images/studio-a-console-1500.webp 1500w" sizes="(max-width: 760px) 100vw, 66vw" loading="lazy" decoding="async" alt="Studio A control room and sofa" style="flex: 1 1 320px; min-width: 0; display: block; aspect-ratio: 3 / 2; background: #242729; object-fit: cover">
-<img src="/images/studio-b-desk-1500.webp" srcset="/images/studio-b-desk-800.webp 800w, /images/studio-b-desk-1500.webp 1500w" sizes="(max-width: 760px) 100vw, 66vw" loading="lazy" decoding="async" alt="Studio B production desk" style="flex: 1 1 320px; min-width: 0; display: block; aspect-ratio: 3 / 2; background: #242729; object-fit: cover">
-<img src="/images/iso-2-1500.webp" srcset="/images/iso-2-800.webp 800w, /images/iso-2-1500.webp 1500w" sizes="(max-width: 760px) 100vw, 66vw" loading="lazy" decoding="async" alt="Iso 2" style="flex: 1 1 320px; min-width: 0; display: block; aspect-ratio: 3 / 2; background: #242729; object-fit: cover">
-<img src="/images/pianist-1500.webp" srcset="/images/pianist-800.webp 800w, /images/pianist-1500.webp 1500w" sizes="(max-width: 760px) 100vw, 66vw" loading="lazy" decoding="async" alt="Pianist at the grand piano" style="flex: 1 1 320px; min-width: 0; display: block; aspect-ratio: 3 / 2; background: #242729; object-fit: cover">
-<img src="/images/lobby-1500.webp" srcset="/images/lobby-800.webp 800w, /images/lobby-1500.webp 1500w" sizes="(max-width: 760px) 100vw, 66vw" loading="lazy" decoding="async" alt="Lobby loft" style="flex: 1 1 320px; min-width: 0; display: block; aspect-ratio: 3 / 2; background: #242729; object-fit: cover">
+<img src="/images/live-room-wide-1500.webp" srcset="/images/live-room-wide-800.webp 800w, /images/live-room-wide-1500.webp 1500w" sizes="(max-width: 760px) 100vw, 66vw" loading="lazy" decoding="async" alt="Live room, wide view" style="display: block; min-width: 0; object-fit: cover; background: #242729; flex: 1 1 320px; aspect-ratio: 3 / 2">
+<img src="/images/studio-a-console-1500.webp" srcset="/images/studio-a-console-800.webp 800w, /images/studio-a-console-1500.webp 1500w" sizes="(max-width: 760px) 100vw, 66vw" loading="lazy" decoding="async" alt="Studio A control room" style="display: block; min-width: 0; object-fit: cover; background: #242729; flex: 1 1 320px; aspect-ratio: 3 / 2">
+<img src="/images/studio-b-desk-1500.webp" srcset="/images/studio-b-desk-800.webp 800w, /images/studio-b-desk-1500.webp 1500w" sizes="(max-width: 760px) 100vw, 66vw" loading="lazy" decoding="async" alt="Studio B" style="display: block; min-width: 0; object-fit: cover; background: #242729; flex: 1 1 320px; aspect-ratio: 3 / 2">
+<img src="/images/iso-2-1500.webp" srcset="/images/iso-2-800.webp 800w, /images/iso-2-1500.webp 1500w" sizes="(max-width: 760px) 100vw, 66vw" loading="lazy" decoding="async" alt="Iso 2" style="display: block; min-width: 0; object-fit: cover; background: #242729; flex: 1 1 320px; aspect-ratio: 3 / 2">
+<img src="/images/pianist-1500.webp" srcset="/images/pianist-800.webp 800w, /images/pianist-1500.webp 1500w" sizes="(max-width: 760px) 100vw, 66vw" loading="lazy" decoding="async" alt="Pianist at the Steinway grand piano" style="display: block; min-width: 0; object-fit: cover; background: #242729; flex: 1 1 320px; aspect-ratio: 3 / 2">
+<img src="/images/lobby-1500.webp" srcset="/images/lobby-800.webp 800w, /images/lobby-1500.webp 1500w" sizes="(max-width: 760px) 100vw, 66vw" loading="lazy" decoding="async" alt="Lobby" style="display: block; min-width: 0; object-fit: cover; background: #242729; flex: 1 1 320px; aspect-ratio: 3 / 2">
 </div>
 </section>
 </Layout>

@@ -1,26 +1,39 @@
 ---
 import Layout from '../layouts/Layout.astro';
 ---
-<Layout title="Contact Us | 25th Street Recording, Oakland" description="Questions or a tour of the studio: call (510) 788-4089 or visit 426 25th Street, Oakland, CA 94612." active="/contact">
-<section style="display: flex; flex-wrap: wrap; gap: 64px 80px; padding: clamp(64px, 8.4vw, 120px) 5% clamp(72px, 9.7vw, 140px)">
-<div style="flex: 1 1 380px; display: flex; flex-direction: column; gap: 28px">
-<h1 style="margin: 0; font-family: 'Poppins', sans-serif; font-weight: 700; letter-spacing: -0.02em; font-size: clamp(48px, 7vw, 104px); line-height: 0.98">Contact Us</h1>
-<p style="margin: 0; color: #d6d8d8; font-size: 19px;">Please reach out with any questions or comments. We are always happy to help answer all of your questions.</p>
-<div style="display: flex; flex-direction: column; gap: 4px"><a href="tel:+15107884089" style="font-size: 22px; font-weight: 500; padding: 8px 0">(510) 788-4089</a><span style="color: #a3a6a6">Please leave a message if we are in session</span></div>
+<Layout title="Contact and Tours | 25th Street Recording, Oakland" description="Book a session or schedule a tour. 426 25th Street, Oakland, CA 94612. Call (510) 788-4089 or send a session inquiry." active="/contact">
+<section style="display: flex; flex-wrap: wrap; align-items: flex-end; gap: 24px 80px; padding: clamp(64px, 8.4vw, 120px) 5% 0">
+<h1 style="flex: 1 1 320px; margin: 0; font-family: 'Poppins', sans-serif; font-weight: 700; letter-spacing: -0.02em; font-size: clamp(56px, 8vw, 116px); line-height: 0.95">Contact Us</h1>
+<p style="flex: 1 1 360px; max-width: 520px; margin: 0; color: #d6d8d8; font-size: 19px">Please reach out with any questions or comments. We are always happy to help answer all of your questions.</p>
+</section>
+<section id="visit" style="display: flex; flex-wrap: wrap; gap: 64px 80px; padding: clamp(72px, 9.7vw, 140px) 5%">
+<div style="flex: 1 1 340px; display: flex; flex-direction: column; gap: 28px">
+<h2 style="margin: 0; font-family: 'Poppins', sans-serif; font-weight: 700; letter-spacing: -0.02em; font-size: clamp(38px, 4.4vw, 64px); line-height: 1">Scheduling a Tour</h2>
+<p style="margin: 0; color: #d6d8d8">Scheduling a tour at 25th Street Recording is the best way to see the space, meet our staff and experience what we have to offer. Our studio is open to all.</p>
+<p style="margin: 0; color: #d6d8d8">Call or message us to schedule a tour.</p>
 <a href="https://www.google.com/maps/search/?api=1&query=25th%20Street%20Recording%2C%20426%2025th%20Street%2C%20Oakland%2C%20CA%2094612" rel="noopener" style="font-size: 20px">426 25th Street<br>Oakland, CA 94612</a>
-<div style="display: flex; flex-direction: column; gap: 16px; padding-top: 24px; border-top: 1px solid #3a3e40">
-<h2 style="margin: 0; font-family: 'Poppins', sans-serif; font-weight: 700; letter-spacing: -0.02em; font-size: clamp(28px, 3vw, 40px); line-height: 1.1">Scheduling a Tour</h2>
-<p style="margin: 0; color: #d6d8d8;">Scheduling a tour at 25th Street Recording is the best way to see the space, meet our staff and experience what we have to offer. Our studio is open to all.</p>
-<p style="margin: 0; color: #d6d8d8;">Call or message us to schedule a tour.</p>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<a href="tel:+15107884089" style="font-size: 20px; padding: 10px 0">(510) 788-4089</a>
+<div style="color: #a3a6a6">Please leave a message if we are in session</div>
 </div>
 </div>
-<form name="inquiry" method="POST" action="/thanks" data-netlify="true" netlify-honeypot="company" style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 28px; padding-top: 12px">
+<form name="inquiry" method="POST" action="/thanks" data-netlify="true" netlify-honeypot="company" style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 28px">
 <input type="hidden" name="form-name" value="inquiry">
 <p hidden><label>Leave this empty <input name="company"></label></p>
-<div style="display: flex; flex-direction: column; gap: 6px"><label for="nm" style="font-size: 15px; color: #d6d8d8">Name</label><input id="nm" name="name" type="text" required autocomplete="name" style="min-height: 50px; box-sizing: border-box; background: transparent; border: 0; border-bottom: 1px solid #a3a6a6; color: #f2efe9; font: inherit; padding: 8px 0"></div>
-<div style="display: flex; flex-direction: column; gap: 6px"><label for="em" style="font-size: 15px; color: #d6d8d8">Email</label><input id="em" name="email" type="email" required autocomplete="email" style="min-height: 50px; box-sizing: border-box; background: transparent; border: 0; border-bottom: 1px solid #a3a6a6; color: #f2efe9; font: inherit; padding: 8px 0"></div>
-<div style="display: flex; flex-direction: column; gap: 6px"><label for="pj" style="font-size: 15px; color: #d6d8d8">Message</label><textarea id="pj" name="project" rows="5" required style="min-height: 50px; box-sizing: border-box; background: transparent; border: 0; border-bottom: 1px solid #a3a6a6; color: #f2efe9; font: inherit; padding: 8px 0; resize: vertical"></textarea></div>
-<button type="submit" style="align-self: flex-start; min-height: 52px; padding: 0 30px; background: #f2efe9; color: #17191a; border: 0; font: inherit; font-size: 14px; letter-spacing: 0.16em; text-transform: uppercase; cursor: pointer">Submit</button>
+<div style="font-size: 14px; letter-spacing: 0.18em; text-transform: uppercase; color: #a3a6a6">Session inquiry</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<label for="nm" style="font-size: 15px; color: #d6d8d8">Name</label>
+<input id="nm" name="name" type="text" required autocomplete="name" style="min-height: 50px; box-sizing: border-box; background: transparent; border: 0; border-bottom: 1px solid #a3a6a6; color: #f2efe9; font: inherit; padding: 8px 0">
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<label for="em" style="font-size: 15px; color: #d6d8d8">Email</label>
+<input id="em" name="email" type="email" required autocomplete="email" style="min-height: 50px; box-sizing: border-box; background: transparent; border: 0; border-bottom: 1px solid #a3a6a6; color: #f2efe9; font: inherit; padding: 8px 0">
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<label for="pj" style="font-size: 15px; color: #d6d8d8">Tell us about the project</label>
+<textarea id="pj" name="project" rows="4" required style="box-sizing: border-box; background: transparent; border: 0; border-bottom: 1px solid #a3a6a6; color: #f2efe9; font: inherit; padding: 8px 0; resize: vertical"></textarea>
+</div>
+<button type="submit" style="align-self: flex-start; min-height: 52px; padding: 0 30px; background: #f2efe9; color: #17191a; border: 0; font: inherit; font-size: 14px; letter-spacing: 0.16em; text-transform: uppercase; cursor: pointer">Send inquiry</button>
 </form>
 </section>
 </Layout>

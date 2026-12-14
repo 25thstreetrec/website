@@ -64,7 +64,7 @@ const business = {
 <a href="/mastering" aria-current={active==="/mastering"?"page":undefined} style="padding: 14px 0">Mastering</a>
 <a href="/contact" aria-current={active==="/contact"?"page":undefined} style="padding: 14px 0">Contact</a>
 </nav>
-<a href="/contact" class="hdr-cta" style="font-size: 14px; letter-spacing: 0.14em; text-transform: uppercase; border: 2px solid #f2efe9; padding: 12px 22px">Contact Us</a>
+<a href="/about" class="hdr-cta" style="font-size: 14px; letter-spacing: 0.14em; text-transform: uppercase; border: 2px solid #f2efe9; padding: 12px 22px">Contact Us</a>
 </header>
 <main id="main">
 <slot />
@@ -93,7 +93,7 @@ const business = {
 <div style="font-size: 14px; color: #a3a6a6; padding-top: 20px">©25th Street Recording LLC</div>
 </form>
 </footer>
-<div class="callbar"><a href="tel:+15107884089">510-788-4089</a><a href="/contact" class="primary">Book Now</a></div>
+<div class="callbar"><a href="tel:+15107884089">Call the studio</a><a href="/contact" class="primary">Book Now</a></div>
 <script is:inline>
 document.addEventListener('click',function(e){var a=e.target.closest('a');if(!a)return;var h=a.getAttribute('href')||'';if(window.gtag){if(h.indexOf('tel:')===0)gtag('event','phone_click');if(h.indexOf('mailto:')===0)gtag('event','email_click');}
 if(a.id==='film'){e.preventDefault();var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/N_RvYlCOUqc?autoplay=1&rel=0';f.title='25th Street Recording: Make Your Masterpiece';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.style.cssText='display:block;width:100%;aspect-ratio:16/9;border:0;background:#000';a.replaceWith(f);if(window.gtag)gtag('event','video_play');}});
